@@ -1,7 +1,7 @@
 ## Keyboard
 
-De site toont geen problemen bij het testen met de kayboard. "Tabben" door de site gaat zo goed als perfect. Het huidige element is altijd aangegeven met een visual focus style.
-De volgorde waarin je door de site tabt is hetzelfde als de visuele layout van de site.
+De site toont geen problemen bij het testen met de keyboard. "Tabben" door de site gaat zo goed als perfect. Het huidige element is altijd aangegeven met een visual focus style.<br>
+De volgorde waarin je door de site tabt is hetzelfde als de visuele layout van de site.<br>
 Er zijn geen onzichtbare elementen waarop gefocussed word.
 
 <details>
@@ -22,8 +22,11 @@ Met het blote oog is het op de site niet helemaal duidelijk waar je wel en waar 
 
 ## Headings and Landmarks
 
-Als je naar de code kijkt zul je zien dat er niet veel gebruikt is gemaakt van landmarks, maar vooral van div elementen. Een paar van deze div elementen zouden vervangen kunnen worden door landmarks zoals `<nav>` en `<footer>`.
+Als je naar de code kijkt zul je zien dat er niet veel gebruikt is gemaakt van landmarks, maar vooral van div elementen. Een paar van deze div elementen zouden vervangen kunnen worden door landmarks zoals `<nav>` en `<footer>`.<br>
 Ook heb ik gebruik gemaakt van de <a href="https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm"> web developer </a> tool waaruit bleek dat er wel gebruik is gemaakt van `<h2>` en `<h3>` headings.
 
+<details>
+<summary> Afbeeldingen </summary>
 <img src="https://user-images.githubusercontent.com/112857131/198407003-3efc310a-fa9c-4001-b904-23d3c425000b.png" width="50%">
 <img src="https://user-images.githubusercontent.com/112857131/198406943-c9a7bc23-c0bf-4244-98f7-45b62556a186.png" width="50%">
+</details>
