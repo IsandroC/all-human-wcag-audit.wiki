@@ -1,4 +1,4 @@
-Bij deze deeltaak ga ik de site van IKEA testen op accessibility.
+Bij deze deeltaak ga ik de site Sumibu.jp testen op accessibility.
 
 ## Inhoudsopgave
 
