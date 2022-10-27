@@ -3,4 +3,4 @@ Bij deze deeltaak ga ik de site <a href="https://sumibu.jp/pages/sumibu#"> Sumib
 ## Inhoudsopgave
 
 * <a href="https://github.com/IsandroC/all-human-wcag-audit/wiki/Lighthouse-Audit"> Lighthouse Audit </a>
-* Handmatige tests
+* <a href="https://github.com/IsandroC/all-human-wcag-audit/wiki/Handmatige-Tests"> Handmatige tests </a>
