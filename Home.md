@@ -2,5 +2,5 @@ Bij deze deeltaak ga ik de site <a href="https://sumibu.jp/pages/sumibu#"> Sumib
 
 ## Inhoudsopgave
 
-* Lighthouse Audit
+* <a href="https://github.com/IsandroC/all-human-wcag-audit/wiki/Lighthouse-Audit"> Lighthouse Audit </a>
 * Handmatige tests
